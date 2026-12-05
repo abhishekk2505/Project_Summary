@@ -1,1 +1,0 @@
-Renewal Monitoring Dashboard: Developed a comprehensive dashboard to track approved renewals, backlogs, and upcoming renewals across multiple products via highcharts visuals and also automating the entire backend data refresh activity (twice per day).
